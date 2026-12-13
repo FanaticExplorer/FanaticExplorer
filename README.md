@@ -3,7 +3,7 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=FanaticExplorer&style=flat-square&color=grey)](https://github.com/FanaticExplorer)
 [![Telegram](https://img.shields.io/badge/@FanaticExplorer-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/FanaticExplorer)
 
-I'm Andrew, I'm 19 y.o. and I'm an IT student. I like automating things, build different tools which fix problems, and sometimes work on [freelance](https://freelancehunt.com/freelancer/FanaticExplorer.html). Feel free to check my work or [contact me](https://portfolio.fanaticexplorer.dev/contact)! •ᴗ•
+I'm Andrew, I'm 20 y.o. and I'm an IT student. I like automating things, build different tools which fix problems, and sometimes work on [freelance](https://freelancehunt.com/freelancer/FanaticExplorer.html). Feel free to check my work or [contact me](https://portfolio.fanaticexplorer.dev/contact)! •ᴗ•
 
 ## My stack
 | Languages | Frontend Libraries I've used | Tools I'm familiar with |
